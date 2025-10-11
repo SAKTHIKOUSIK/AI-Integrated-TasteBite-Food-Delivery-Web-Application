@@ -1,0 +1,99 @@
+/* Reset and Centering */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+}
+
+/* Confirmation Container */
+.checkout-container {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    position: relative;
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+/* Thank You Header */
+.checkout-header h1 {
+    font-size: 2.5rem;
+    color: #2ecc71;
+    animation: popIn 1s ease-in-out;
+}
+
+.checkout-header p {
+    font-size: 1.2rem;
+    color: #555;
+}
+
+/* Green Tick Mark */
+.tick-mark {
+    font-size: 5rem;
+    color: #2ecc71;
+    margin-bottom: 15px;
+    animation: bounceIn 1.2s ease-in-out;
+}
+
+/* Continue Shopping Button */
+.place-order-btn {
+    display: inline-block;
+    padding: 12px 25px;
+    font-size: 1rem;
+    color: white;
+    background-color: #2ecc71;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: 0.3s ease;
+    animation: fadeInUp 1.2s ease-in-out;
+}
+
+.place-order-btn:hover {
+    background-color: #27ae60;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Confetti Animation */
+.confetti {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    background-color: gold;
+    opacity: 0.7;
+    animation: fall linear infinite;
+}
+
+/* Keyframe Animations */
+@keyframes popIn {
+    0% { transform: scale(0.5); opacity: 0; }
+    100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes bounceIn {
+    0% { transform: scale(0); opacity: 0; }
+    60% { transform: scale(1.2); opacity: 1; }
+    100% { transform: scale(1); }
+}
+
+@keyframes fadeIn {
+    0% { opacity: 0; transform: translateY(-20px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+    0% { opacity: 0; transform: translateY(30px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fall {
+    0% { transform: translateY(0); opacity: 1; }
+    100% { transform: translateY(100vh); opacity: 0; }
+}

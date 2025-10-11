@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TasteBite - Discover Amazing Restaurants</title>
+    <link rel="stylesheet" href="Restaurant.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-content">
+            <div class="logo">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2M7 2v20M21 15V2v0a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/>
+                    <path d="M8 12h8"/>
+                    <path d="M8 16h8"/>
+                </svg>
+                <span>TasteBite</span>
+            </div>
+            <div class="nav-links">
+                <a href="#" class="active">Home</a>
+                <a href="#">Restaurants</a>
+                <a href="#">Cuisines</a>
+                <a href="#">About</a>
+                <a href="register.html" class="sign-in">Sign In</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Discover Amazing Restaurants</h1>
+            <p>Explore the finest dining experiences in your area</p>
+            <div class="search-bar">
+                <input type="text" placeholder="Search for restaurants or cuisines...">
+                <button>Search</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="featured">
+            <h2>Featured Restaurants</h2>
+            <div class="restaurant-grid">
+                <!-- Row 1 -->
+                <article class="restaurant-card" onclick="window.location.href='Menu.html'">
+                    <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&q=80')">
+                        <span class="rating">4.6 ★</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Meghana Biryani</h3>
+                        <p class="address">Address: 15th Cross, BTM Layout, Bangalore</p>
+                        <p class="cuisine">Cuisine types: <span>Hyderabadi, Andhra</span></p>
+                    </div>
+                </article>
+
+                <article class="restaurant-card" onclick="window.location.href='andhra-menu.html'">
+                    <div class="card-image" style="background-image: url('https://soupeduprecipes.com/wp-content/uploads/2021/09/how-to-make-Singapore-Noodles-recipe-740x560.png?crop=1')">
+                        <span class="rating">4.8 ★</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Nagaland Kitchen</h3>
+                        <p class="address">Address: 7th Block, Koramangala, Bangalore</p>
+                        <p class="cuisine">Cuisine types: <span>North Eastern, Chinese</span></p>
+                    </div>
+                </article>
+
+                <article class="restaurant-card" onclick="window.location.href='dosa-menu.html'">
+                    <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1630383249896-424e482df921?auto=format&fit=crop&q=80')">
+                        <span class="rating">4.7 ★</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>MTR - Mavalli Tiffin Room</h3>
+                        <p class="address">Address: Lalbagh Road, Basavanagudi, Bangalore</p>
+                        <p class="cuisine">Cuisine types: <span>South Indian, Traditional</span></p>
+                    </div>
+                </article>
+
+                <!-- Row 2 -->
+                <article class="restaurant-card" onclick="window.location.href='curry-menu.html'">
+                    <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&q=80')">
+                        <span class="rating">4.5 ★</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Punjabi Dhaba</h3>
+                        <p class="address">Address: 80 Feet Road, Indiranagar, Bangalore</p>
+                        <p class="cuisine">Cuisine types: <span>North Indian, Punjabi</span></p>
+                    </div>
+                </article>
+
+                <article class="restaurant-card" onclick="window.location.href='guntur-menu.html'">
+                    <div class="card-image" style="background-image: url('https://karnatakatourism.org/wp-content/uploads/2020/05/Puliyodharai.jpg')">
+                        <span class="rating">4.9 ★</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Puliyogare Point</h3>
+                        <p class="address">Address: 6th Block, Jayanagar, Bangalore</p>
+                        <p class="cuisine">Cuisine types: <span>Karnataka, Traditional</span></p>
+                    </div>
+                </article>
+
+                <article class="restaurant-card" onclick="window.location.href='chennai-menu.html'">
+                    <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&q=80')">
+                        <span class="rating">4.4 ★</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Koshy's</h3>
+                        <p class="address">Address: St. Mark's Road, MG Road, Bangalore</p>
+                        <p class="cuisine">Cuisine types: <span>Continental, Indian</span></p>
+                    </div>
+                </article>
+
+                <!-- Row 3 -->
+                <article class="restaurant-card" onclick="window.location.href='kerala-menu.html'">
+                    <div class="card-image" style="background-image: url('https://farm5.staticflickr.com/4551/38906976401_27bd27e344_o_d.jpg')">
+                        <span class="rating">4.6 ★</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Kerala Kitchen</h3>
+                        <p class="address">Address: 3rd Block, Banashankari, Bangalore</p>
+                        <p class="cuisine">Cuisine types: <span>Kerala, Seafood</span></p>
+                    </div>
+                </article>
+
+                <article class="restaurant-card" onclick="window.location.href='chettinad-menu.html'">
+                    <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?auto=format&fit=crop&q=80')">
+                        <span class="rating">4.8 ★</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Chettinad Palace</h3>
+                        <p class="address">Address: 5th Block, HSR Layout, Bangalore</p>
+                        <p class="cuisine">Cuisine types: <span>Chettinad, Tamil Nadu</span></p>
+                    </div>
+                </article>
+
+                <article class="restaurant-card" onclick="window.location.href='mumbai-menu.html'">
+                    <div class="card-image" style="background-image: url('https://blog.swiggy.com/wp-content/uploads/2024/02/Pav-Bhaji-1-1024x538.jpg')">
+                        <span class="rating">4.7 ★</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Bombay Brasserie</h3>
+                        <p class="address">Address: 100 Feet Road, Domlur, Bangalore</p>
+                        <p class="cuisine">Cuisine types: <span>Maharashtrian, Street Food</span></p>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About TasteBite</h4>
+                <p>Discover the best restaurants in your area with TasteBite.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <a href="#">About Us</a>
+                <a href="#">Contact</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+            <div class="footer-section">
+                <h4>Connect With Us</h4>
+                <div class="social-links">
+                    <a href="#">Facebook</a>
+                    <a href="#">Twitter</a>
+                    <a href="#">Instagram</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 TasteBite. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart - TasteBite</title>
+    <link rel="stylesheet" href="Cart.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-content">
+            <div class="logo">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2M7 2v20M21 15V2v0a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/>
+                    <path d="M8 12h8"/>
+                    <path d="M8 16h8"/>
+                </svg>
+                <span>TasteBite</span>
+            </div>
+            <div class="nav-links">
+                <a href="Restaurant.html">Home</a>
+                <a href="#" class="active">Restaurants</a>
+                <a href="#">Cuisines</a>
+                <a href="#">About</a>
+                <a href="signin.html" class="sign-in">Sign In</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="cart-container">
+        <header class="cart-header">
+            <h1>Your Cart</h1>
+            <p>3 items in cart</p>
+        </header>
+
+        <main class="cart-items">
+            <div class="cart-item">
+                <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&q=80" alt="Chicken Biryani">
+                <div class="item-details">
+                    <h3>Special Chicken Biryani</h3>
+                    <p>Paradise Biryani</p>
+                </div>
+                <div class="quantity-controls">
+                    <form action="UpdateQuantity" method="POST" style="display: inline;">
+                        <input type="hidden" name="itemId" value="1">
+                        <input type="hidden" name="action" value="decrease">
+                        <button type="submit" class="qty-btn">-</button>
+                    </form>
+                    <span>2</span>
+                    <form action="UpdateQuantity" method="POST" style="display: inline;">
+                        <input type="hidden" name="itemId" value="1">
+                        <input type="hidden" name="action" value="increase">
+                        <button type="submit" class="qty-btn">+</button>
+                    </form>
+                </div>
+                <div class="price">₹698</div>
+                <form action="RemoveItem" method="POST" style="display: inline;">
+                    <input type="hidden" name="itemId" value="1">
+                    <button type="submit" class="remove-btn">×</button>
+                </form>
+            </div>
+
+            <div class="cart-item">
+                <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&q=80" alt="Mutton Biryani">
+                <div class="item-details">
+                    <h3>Mutton Biryani</h3>
+                    <p>Paradise Biryani</p>
+                </div>
+                <div class="quantity-controls">
+                    <form action="UpdateQuantity" method="POST" style="display: inline;">
+                        <input type="hidden" name="itemId" value="2">
+                        <input type="hidden" name="action" value="decrease">
+                        <button type="submit" class="qty-btn">-</button>
+                    </form>
+                    <span>1</span>
+                    <form action="UpdateQuantity" method="POST" style="display: inline;">
+                        <input type="hidden" name="itemId" value="2">
+                        <input type="hidden" name="action" value="increase">
+                        <button type="submit" class="qty-btn">+</button>
+                    </form>
+                </div>
+                <div class="price">₹449</div>
+                <form action="RemoveItem" method="POST" style="display: inline;">
+                    <input type="hidden" name="itemId" value="2">
+                    <button type="submit" class="remove-btn">×</button>
+                </form>
+            </div>
+
+            <div class="cart-item">
+                <img src="https://images.unsplash.com/photo-1599043513900-ed6fe01d3833?auto=format&fit=crop&q=80" alt="Veg Biryani">
+                <div class="item-details">
+                    <h3>Special Veg Biryani</h3>
+                    <p>Paradise Biryani</p>
+                </div>
+                <div class="quantity-controls">
+                    <form action="UpdateQuantity" method="POST" style="display: inline;">
+                        <input type="hidden" name="itemId" value="3">
+                        <input type="hidden" name="action" value="decrease">
+                        <button type="submit" class="qty-btn">-</button>
+                    </form>
+                    <span>1</span>
+                    <form action="UpdateQuantity" method="POST" style="display: inline;">
+                        <input type="hidden" name="itemId" value="3">
+                        <input type="hidden" name="action" value="increase">
+                        <button type="submit" class="qty-btn">+</button>
+                    </form>
+                </div>
+                <div class="price">₹299</div>
+                <form action="RemoveItem" method="POST" style="display: inline;">
+                    <input type="hidden" name="itemId" value="3">
+                    <button type="submit" class="remove-btn">×</button>
+                </form>
+            </div>
+        </main>
+
+        <footer class="cart-footer">
+            <div class="subtotal">
+                <span>Subtotal</span>
+                <span>₹1,446</span>
+            </div>
+            <div class="delivery-fee">
+                <span>Delivery Fee</span>
+                <span>₹40</span>
+            </div>
+            <div class="taxes">
+                <span>Taxes</span>
+                <span>₹72</span>
+            </div>
+            <div class="total">
+                <span>Total</span>
+                <span>₹1,558</span>
+            </div>
+            <form action="Checkout" method="POST">
+                <button type="submit" class="checkout-btn">Proceed to Checkout</button>
+            </form>
+            <form action="ContinueShopping" method="GET">
+                <button type="submit" class="continue-shopping">Continue Shopping</button>
+            </form>
+        </footer>
+    </div>
+
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About TasteBite</h4>
+                <p>Discover the best restaurants in your area with TasteBite.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <a href="#">About Us</a>
+                <a href="#">Contact</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+            <div class="footer-section">
+                <h4>Connect With Us</h4>
+                <div class="social-links">
+                    <a href="#">Facebook</a>
+                    <a href="#">Twitter</a>
+                    <a href="#">Instagram</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 TasteBite. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

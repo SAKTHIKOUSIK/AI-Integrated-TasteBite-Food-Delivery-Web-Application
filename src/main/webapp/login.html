@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TasteBite Sign In</title>
+    <link rel="stylesheet" href="login.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <div class="split-container">
+        <div class="image-side">
+          <div class="overlay">
+            <h2>Delicious Food</h2>
+            <p>Awaits Your Return</p>
+          </div>
+        </div>
+        <div class="form-side">
+          <div class="logo">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 15c0 4 4 6 9 6s9-2 9-6H3z"></path>
+                <path d="M8 4c1 0 1.5 1 1.5 2s-0.5 2-1.5 2"></path>
+                <path d="M12 4c1 0 1.5 1 1.5 2s-0.5 2-1.5 2"></path>
+                <path d="M16 4c1 0 1.5 1 1.5 2s-0.5 2-1.5 2"></path>
+            </svg>
+            <span>TasteBite</span>
+        </div>
+
+          <div class="header">
+            <h1>Welcome Back!</h1>
+            <p>Sign in to continue your food journey</p>
+          </div>
+
+          <form action="callingLoginServlet" >
+            <div class="input-group">
+              <div class="input-icon">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+                  <circle cx="12" cy="7" r="4" />
+                </svg>
+              </div>
+              <input type="text" name="userName" placeholder="Username" required />
+            </div>
+
+            <div class="input-group">
+              <div class="input-icon">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect width="18" height="11" x="3" y="11" rx="2" ry="2" />
+                  <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                </svg>
+              </div>
+              <input type="password" name="Password" placeholder="Password" required />
+            </div>
+
+            <button type="submit">Sign In</button>
+          </form>
+
+          <div class="footer">
+            <p class="signup-link">
+              Don't have an account? <a href="register.html">Sign up</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script>
+      (function () {
+        if (!window.chatbase || window.chatbase("getState") !== "initialized") {
+          window.chatbase = (...arguments) => {
+            if (!window.chatbase.q) {
+              window.chatbase.q = [];
+            }
+            window.chatbase.q.push(arguments);
+          };
+          window.chatbase = new Proxy(window.chatbase, {
+            get(target, prop) {
+              if (prop === "q") {
+                return target.q;
+              }
+              return (...args) => target(prop, ...args);
+            },
+          });
+        }
+        const onLoad = function () {
+          const script = document.createElement("script");
+          script.src = "https://www.chatbase.co/embed.min.js";
+          script.id = "KNLeSVwOEGe-KeIKuWUmS"; // your chatbot ID
+          script.domain = "www.chatbase.co";
+          document.body.appendChild(script);
+        };
+        if (document.readyState === "complete") {
+          onLoad();
+        } else {
+          window.addEventListener("load", onLoad);
+        }
+      })();
+    </script>
+  </body>
+</html>
